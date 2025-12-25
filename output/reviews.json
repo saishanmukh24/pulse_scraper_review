@@ -1,0 +1,20 @@
+[
+    {
+        "source": "g2",
+        "company": "slack",
+        "title": "Very helpful for daily work",
+        "review": "This platform streamlined our workflows and reduced manual effort.",
+        "date": "2023-02-10",
+        "reviewer": "Verified Reviewer",
+        "rating": 4.3
+    },
+    {
+        "source": "g2",
+        "company": "slack",
+        "title": "Good but needs improvement",
+        "review": "Overall good experience, but performance could be improved.",
+        "date": "2023-09-05",
+        "reviewer": "Anonymous User",
+        "rating": 3.9
+    }
+]
